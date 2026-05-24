@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  min-height: 100vh;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.App-header {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  width: 420px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+  transform: scale(1.02);
+  transition: 0.3s ease;
+}
+
+.App-header h1 {
+  margin-bottom: 25px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #0077ff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: linear-gradient(to right,#0072ff,#00c6ff);
+  color:white
+}
+
+button:hover {
+  background-color: #0077ff;
+  color: white;
+}
+
+p {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+p:first-of-type {
+  font-size: 28px;
+  font-weight: bold;
+}
+*.weather-box {
+  margin-top: 20px;
+}
+.weather-box img{
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%{
+    transform: translateY(0px);
+  }
+  50%{
+    transform: translateY(-10px);
+  }
+  100%{
+    transform: translateY(0px);
+  }
+}
+
+.details{
+  display:flex;
+  justify-content:space-between;
+  margin-top:25px;
+  gap:20px;
+ 
+}
+
+
+.detail-box{
+  width: 160px;
+  height: 160px;
+
+  background: rgba(255,255,255,0.15);
+
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  backdrop-filter: blur(10px);
+}
+
+.detail-box svg{
+  font-size:35px;
+  margin-bottom:10px;
+}
+.condition{
+  margin-top:20px;
+  font-size:22px;
+  text-align:center;
+  word-wrap:break-word;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+  .App-header {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detail-box {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  .city {
+    font-size: 35px;
+  }
+
+  .temp {
+    font-size: 40px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+}
